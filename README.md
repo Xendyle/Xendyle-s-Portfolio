@@ -1,4 +1,3 @@
-<!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="UTF-8">
@@ -157,10 +156,10 @@ footer {
     <h2>Xen's Art Space</h2>
 
     <ul>
-        <li><a href="index.html">🏠 Home</a></li>
-        <li>writing.html📖 Writing</a></li>
-        <li>photography.html📷 Photography</a></li>
-        <li>drawings.html✏️ Drawings</a></li>
+        <li><a href="Xen's Artspace.html">🏠 Home</a></li>
+        <li><a href="writing.html">📖 Writing</a></li>
+        <li><a href="photography.html">📷 Photography</a></li>
+        <li><a href="drawings.html">✏️ Drawings</a></li>
         <li><a href="poetry.html">📝 Poetry</a></li>
         <li><a href="about.html">🌙 About</a></li>
         <li><a href="contact.html">📧 Contact</a></li>
@@ -237,12 +236,6 @@ footer {
 
     <footer>
         © 2026 Xen's Art Space • Writer • Artist • Photographer
-    </footer>
-
-</div>
-
-</body>
-</html>
     </footer>
 
 </div>
