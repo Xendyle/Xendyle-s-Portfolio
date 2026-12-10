@@ -82,7 +82,7 @@ footer {
     <h2>Xen's Art Space</h2>
 
     <ul>
-        <li><a href="Xen's Artspace.html">🏠 Home</a></li>
+        <li><a href="Xendyle's Portfolio.html">🏠 Home</a></li>
         <li><a href="writing.html">📖 Writing</a></li>
         <li><a href="photography.html">📷 Photography</a></li>
         <li><a href="drawings.html">✏️ Drawings</a></li>
@@ -97,11 +97,11 @@ footer {
 
     <section class="hero">
 
-        <h1>Xen's Art Space</h1>
+        <h1>Xendyle's Portfolio</h1>
 
         <p>
             A collection of drawings, photography, short fiction,
-            poetry, and creative experiments. Every piece is a
+            poetry, creative experiments, blogs... literally anything. Every piece is a
             reflection of observation, imagination, and the stories
             hidden within everyday life.
         </p>
@@ -126,10 +126,6 @@ footer {
             images/photo1.jpg
             <div class="card-content">
                 <h2>Photography</h2>
-                <p>
-                    Capturing quiet moments and perspectives often
-                    overlooked in everyday life.
-                </p>
                 <a class="button" href="photo1.html">View Gallery</a>
             </div>
         </div>
@@ -137,11 +133,7 @@ footer {
         <div class="card">
             images/story1.jpg
             <div class="card-content">
-                <h2>Short Story</h2>
-                <p>
-                    Fiction inspired by memory, emotion,
-                    and observation.
-                </p>
+                <h2>Short Stories</h2>
                 <a class="button" href="story1.html">Read Story</a>
             </div>
         </div>
@@ -149,11 +141,7 @@ footer {
         <div class="card">
             images/poetry1.jpg
             <div class="card-content">
-                <h2>Poetry Collection</h2>
-                <p>
-                    Thoughts, reflections, and fragments
-                    of imagination captured in verse.
-                </p>
+                <h2>Poetry </h2>
                 <a class="button" href="poetry.html">Read Poems</a>
             </div>
         </div>
@@ -161,7 +149,7 @@ footer {
     </section>
 
     <footer>
-        © 2026 Xen's Art Space • Writer • Artist • Photographer
+        © 2026-2027 Xendyle Chua • Writer • Artist • Photographer
     </footer>
 
 </div>
