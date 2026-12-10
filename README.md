@@ -1,5 +1,3 @@
-laptop wallapaper.jfif
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
