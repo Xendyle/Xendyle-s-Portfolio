@@ -2,18 +2,16 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Xen's Art Space</title>
+<title>Xendyle's Portfolio</title>
 
 <style>
 
 body {
     margin: 0;
     font-family: "Courier New", Courier, monospace;
-    background-color: #f6edff;
-    color: #2d1b36;
+    background-color: #eef8ee;
+    color: #1f3d1f;
 }
-
-/* SIDEBAR */
 
 .sidebar {
     position: fixed;
@@ -21,36 +19,13 @@ body {
     top: 0;
     width: 240px;
     height: 100%;
-    background: linear-gradient(to bottom, #4a1d63, #2f1240);
+    background: linear-gradient(to bottom, #2e6b3e, #1b4d2a);
     overflow-y: auto;
     box-shadow: 4px 0px 15px rgba(0,0,0,0.2);
 }
 
 .sidebar h2 {
     color: white;
-    text-align: center;
-    padding: 25px 15px;
-    margin: 0;
-    border-bottom: 1px solid rgba(255,255,255,0.2);
-    font-size: 1.2rem;
-}
-
-.sidebar ul {
-    list-style: none;
-    margin: 0;
-    padding: 0;
-}
-
-.sidebar li {
-    border-bottom: 1px solid rgba(255,255,255,0.08);
-}
-
-.sidebar a {
-    display: block;
-    padding: 16px 20px;
-    color: white;
-    text-decoration: none;
-    transition: 0.3s;
 }
 
 .sidebar a:hover {
@@ -58,37 +33,10 @@ body {
     padding-left: 28px;
 }
 
-/* MAIN CONTENT */
-
-.main-content {
-    margin-left: 240px;
-    padding: 50px;
-}
-
-.hero {
-    text-align: center;
-    margin-bottom: 50px;
-}
-
 .hero h1 {
-    color: #4a1d63;
+    color: #2e6b3e;
     font-size: 3.5rem;
     margin-bottom: 15px;
-}
-
-.hero p {
-    font-size: 1.1rem;
-    max-width: 700px;
-    margin: auto;
-    line-height: 1.8;
-}
-
-/* GALLERY */
-
-.gallery {
-    display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
-    gap: 30px;
 }
 
 .card {
@@ -96,37 +44,18 @@ body {
     border-radius: 15px;
     overflow: hidden;
     box-shadow: 0px 4px 15px rgba(0,0,0,0.12);
-    transition: transform 0.3s ease;
-}
-
-.card:hover {
-    transform: translateY(-8px);
-}
-
-.card img {
-    width: 100%;
-    height: 220px;
-    object-fit: cover;
-}
-
-.card-content {
-    padding: 20px;
+    border: 2px solid #cfe6cf;
 }
 
 .card-content h2 {
-    color: #4a1d63;
-    margin-top: 0;
-}
-
-.card-content p {
-    line-height: 1.7;
+    color: #2e6b3e;
 }
 
 .button {
     display: inline-block;
     margin-top: 10px;
     padding: 10px 16px;
-    background-color: #4a1d63;
+    background-color: #2e6b3e;
     color: white;
     text-decoration: none;
     border-radius: 8px;
@@ -134,18 +63,15 @@ body {
 }
 
 .button:hover {
-    background-color: #6f2f94;
+    background-color: #3f8a52;
 }
-
-/* FOOTER */
 
 footer {
     margin-top: 50px;
     text-align: center;
-    color: #5c4a66;
+    color: #4a6f4a;
     font-size: 0.9rem;
 }
-
 </style>
 </head>
 
