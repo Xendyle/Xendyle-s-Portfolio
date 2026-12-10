@@ -12,8 +12,7 @@ body {
     font-family: "Courier New", Courier, monospace;
     color: #1f3d1f;
 
-    background-image: url("laptop wallapaper.jfif")
-);
+    background-image: url("laptop wallapaper.jfif");
     background-repeat: no-repeat;
     background-position: center;
     background-size: cover;
