@@ -113,11 +113,7 @@ footer {
         <div class="card">
             images/drawing1.jpg
             <div class="card-content">
-                <h2>Pencil Drawing</h2>
-                <p>
-                    Exploring light, shadow, and emotion through
-                    traditional sketching techniques.
-                </p>
+                <h2>Art</h2>
                 <a class="button" href="drawing1.html">View Piece</a>
             </div>
         </div>
