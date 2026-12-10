@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Photo Gallery</title>
+
+<style>
+body {
+    margin: 0;
+    font-family: "Courier New", Courier, monospace;
+    background-image: url("Laptop Paper.jfif");
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 40px auto;
+    padding: 30px;
+    background: rgba(255,255,255,0.9);
+    border-radius: 20px;
+}
+
+h1 {
+    text-align: center;
+    color: #2e6b3e;
+}
+
+.gallery {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 25px;
+}
+
+.gallery-item {
+    text-decoration: none;
+    color: inherit;
+}
+
+.gallery-item img {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+    border-radius: 15px;
+    transition: transform 0.3s ease;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+}
+
+.gallery-item img:hover {
+    transform: scale(1.05);
+}
+
+.caption {
+    text-align: center;
+    margin-top: 10px;
+    font-size: 1rem;
+    color: #2e6b3e;
+    font-weight: bold;
+}
+
+.home-button {
+    display: block;
+    width: fit-content;
+    margin: 30px auto 0;
+    padding: 10px 20px;
+    background: #2e6b3e;
+    color: white;
+    text-decoration: none;
+    border-radius: 10px;
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <h1>📸 Photo Gallery</h1>
+
+    <div class="gallery">
+
+        <a href="photo1.html" class="gallery-item">
+            <img src="photo1.jpg" alt="Photo 1">
+            <div class="caption">Nature</div>
+        </a>
+
+        <a href="photo2.html" class="gallery-item">
+            <img src="photo2.jpg" alt="Photo 2">
+            <div class="caption">City Life</div>
+        </a>
+
+        <a href="photo3.html" class="gallery-item">
+            <img src="photo3.jpg" alt="Photo 3">
+            <div class="caption">Travel</div>
+        </a>
+
+        <a href="photo4.html" class="gallery-item">
+            <img src="photo4.jpg" alt="Photo 4">
+            <div class="caption">People</div>
+        </a>
+
+        <a href="photo5.html" class="gallery-item">
+            <img src="photo5.jpg" alt="Photo 5">
+            <div class="caption">Architecture</div>
+        </a>
+
+        <a href="photo6.html" class="gallery-item">
+            <img src="photo6.jpg" alt="Photo 6">
+            <div class="caption">Favorites</div>
+        </a>
+
+    </div>
+
+    <a class="home-button" href="Xendyle's Portfolio.html">🏠 Back Home</a>
+
+</div>
+
+</body>
+</html>
