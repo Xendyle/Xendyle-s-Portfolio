@@ -202,7 +202,7 @@ footer {
         </div>
 
         <div class="card">
-            <img src="images/photo1.jpg" alt="Photography">
+            <img src="Pond.jpeg" alt="Photography">
             <div class="card-content">
                 <h2>Photography</h2>
                 <a class="button" href="photo1.html">View Gallery</a>
