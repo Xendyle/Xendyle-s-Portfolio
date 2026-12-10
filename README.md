@@ -167,7 +167,7 @@ footer {
     <ul>
         <li><a href="Xendyle's Portfolio.html">🏠 Home</a></li>
         <li><a href="writing.html">📖 Writing</a></li>
-        <li><a href="photography.html">📷 Photography</a></li>
+        <li><a href="Photo-Gallery.html">📷 Photography</a></li>
         <li><a href="drawings.html">✏️ Drawings</a></li>
         <li><a href="poetry.html">📝 Poetry</a></li>
         <li><a href="about.html">🌙 About</a></li>
@@ -205,7 +205,7 @@ footer {
             <img src="Pond.jpeg" alt="Photography">
             <div class="card-content">
                 <h2>Photography</h2>
-                <a class="button" href="photo1.html">View Gallery</a>
+                <a class="button" href="Photo-Gallery.html">View Gallery</a>
             </div>
         </div>
 
